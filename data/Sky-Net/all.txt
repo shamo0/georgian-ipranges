@@ -1,6 +1,0 @@
-AS199045	ASN	LTD Sky-NetGeorgia
-5.10.39.0/24	Route	LTD Sky-NetGeorgia
-5.10.38.0/24	Route	LTD Sky-NetGeorgia
-5.10.37.0/24	Route	LTD Sky-NetGeorgia
-5.10.36.0/24	Route	LTD Sky-NetGeorgia
-5.10.34.0/24	Route	LTD Sky-Net
