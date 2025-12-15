@@ -1,0 +1,22 @@
+
+Result	Type	Description
+AS57768	ASN	LLC SkytelGeorgia
+AS51481	ASN	LLC SkytelGeorgia
+AS49628	ASN	LLC SkytelGeorgia
+AS43715	ASN	LLC SkytelGeorgia
+78.40.104.0/22	Route	LLC SkytelGeorgia
+5.187.9.0/24	Route	LLC SkytelGeorgia
+5.187.8.0/24	Route	LLC SkytelGeorgia
+5.187.8.0/21	Route	LLC SkytelGeorgia
+5.187.15.0/24	Route	LLC SkytelGeorgia
+5.187.12.0/24	Route	LLC SkytelGeorgia
+37.75.128.0/21	Route	LLC SkytelGeorgia
+2a0a:2900::/29	Route	LLC SkytelGeorgia
+193.176.215.0/24	Route	LLC SkytelGeorgia
+193.176.213.0/24	Route	LLC SkytelGeorgia
+193.176.212.0/24	Route	LLC SkytelGeorgia
+193.176.212.0/22	Route	LLC SkytelGeorgia
+188.227.192.0/22	Route	LLC SkytelGeorgia
+185.81.92.0/22	Route	LLC SkytelGeorgia
+185.46.176.0/22	Route	LLC SkytelGeorgia
+185.168.224.0/22	Route	LLC Skytel

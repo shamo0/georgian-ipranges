@@ -1,0 +1,41 @@
+{"ip":"94.43.37.214:443","organization":"NONE","commonName":"*","san":""}
+{"ip":"94.43.11.23:443","organization":"NONE","commonName":"emwo.ge","san":"emwo.ge, euro.emwo.ge"}
+{"ip":"94.43.11.25:443","organization":"NONE","commonName":"hr.bsma.edu.ge","san":"hr.bsma.edu.ge"}
+{"ip":"94.43.11.20:443","organization":"NONE","commonName":"exams.bsma.edu.ge","san":"exams.bsma.edu.ge"}
+{"ip":"94.43.11.27:443","organization":"NONE","commonName":"portal.bsma.edu.ge","san":"portal.bsma.edu.ge"}
+{"ip":"94.43.0.6:443","organization":"NONE","commonName":"gangcho.synology.me","san":"*.gangcho.synology.me, gangcho.synology.me"}
+{"ip":"94.43.1.38:443","organization":"NONE","commonName":"IOS-Self-Signed-Certificate-3064045403","san":""}
+{"ip":"94.43.1.90:443","organization":"NONE","commonName":"IOS-Self-Signed-Certificate-3040123494","san":""}
+{"ip":"94.43.1.234:443","organization":"NONE","commonName":"m.mrcheveli.com","san":"m.mrcheveli.com"}
+{"ip":"94.43.11.23:443","organization":"NONE","commonName":"emwo.ge","san":"emwo.ge, euro.emwo.ge"}
+{"ip":"94.43.11.20:443","organization":"NONE","commonName":"exams.bsma.edu.ge","san":"exams.bsma.edu.ge"}
+{"ip":"94.43.11.25:443","organization":"NONE","commonName":"hr.bsma.edu.ge","san":"hr.bsma.edu.ge"}
+{"ip":"94.43.11.27:443","organization":"NONE","commonName":"portal.bsma.edu.ge","san":"portal.bsma.edu.ge"}
+{"ip":"94.43.20.48:443","organization":"JF","commonName":"94.43.20.48","san":""}
+{"ip":"94.43.32.202:443","organization":"NONE","commonName":"gd.ge","san":""}
+{"ip":"94.43.37.214:443","organization":"NONE","commonName":"*","san":""}
+{"ip":"94.43.43.147:443","organization":"NONE","commonName":"letbilisi.ge","san":"letbilisi.ge, www.letbilisi.ge"}
+{"ip":"94.43.48.93:443","organization":"NONE","commonName":"onlinemaxima.ge","san":"maxima.ge, onlinemaxima.ge"}
+{"ip":"94.43.48.92:443","organization":"Maxima","commonName":"mail.maxima.ge","san":""}
+{"ip":"94.43.48.210:443","organization":"HTTPS Management Certificate for SonicWALL (self-signed)","commonName":"192.168.168.168","san":""}
+{"ip":"94.43.48.226:443","organization":"RD Software","commonName":"tplinkwifi.net","san":""}
+{"ip":"94.43.52.182:443","organization":"NA","commonName":"Appliance_Certificate_9jomUKWUwkwjszA","san":""}
+{"ip":"94.43.52.234:443","organization":"pfSense webConfigurator Self-Signed Certificate","commonName":"pfSense-686d66673b423","san":"pfSense-686d66673b423"}
+{"ip":"94.43.59.142:443","organization":"DS_NEW_2","commonName":"94.43.59.142","san":""}
+{"ip":"94.43.61.144:443","organization":"Ministry of Foreign Affairs of Georgia","commonName":"geoconsul.gov.ge","san":"geoconsul.gov.ge, www.geoconsul.gov.ge, evisa.gov.ge, www.evisa.gov.ge, eugeo-readmission.gov.ge, www.eugeo-readmission.gov.ge, chat.eugeo-readmission.gov.ge, new.geoconsul.gov.ge, back.geoconsul.gov.ge"}
+{"ip":"94.43.61.147:443","organization":"Ministry of Foreign Affairs of Georgia","commonName":"geoconsul.gov.ge","san":"geoconsul.gov.ge, www.geoconsul.gov.ge, evisa.gov.ge, www.evisa.gov.ge, eugeo-readmission.gov.ge, www.eugeo-readmission.gov.ge, chat.eugeo-readmission.gov.ge, new.geoconsul.gov.ge, back.geoconsul.gov.ge"}
+{"ip":"94.43.61.151:443","organization":"Ministry of Foreign Affairs of Georgia","commonName":"*.mfa.gov.ge","san":"*.mfa.gov.ge, mfa.gov.ge, test1.mfa.gov.ge, gc-api.mfa.gov.ge"}
+{"ip":"94.43.61.169:443","organization":"Ministry of Foreign Affairs of Georgia","commonName":"*.mfa.gov.ge","san":"*.mfa.gov.ge, mfa.gov.ge, test1.mfa.gov.ge, gc-api.mfa.gov.ge"}
+{"ip":"94.43.61.168:443","organization":"Ministry of Foreign Affairs of Georgia","commonName":"*.mfa.gov.ge","san":"*.mfa.gov.ge, mfa.gov.ge, test1.mfa.gov.ge, gc-api.mfa.gov.ge"}
+{"ip":"94.43.61.174:443","organization":"Ministry of Foreign Affairs of Georgia","commonName":"geoconsul.gov.ge","san":"geoconsul.gov.ge, www.geoconsul.gov.ge, evisa.gov.ge, www.evisa.gov.ge, eugeo-readmission.gov.ge, www.eugeo-readmission.gov.ge, chat.eugeo-readmission.gov.ge, new.geoconsul.gov.ge, back.geoconsul.gov.ge"}
+{"ip":"94.43.61.184:443","organization":"Ministry of Foreign Affairs of Georgia","commonName":"*.mfa.gov.ge","san":"*.mfa.gov.ge, mfa.gov.ge, test1.mfa.gov.ge, gc-api.mfa.gov.ge"}
+{"ip":"94.43.61.194:443","organization":"Dentstal","commonName":"94.43.61.194","san":""}
+{"ip":"94.43.92.62:443","organization":"Cisco Systems Inc","commonName":"firepower","san":""}
+{"ip":"94.43.92.90:443","organization":"NONE","commonName":"*.ggtc.ge","san":"*.ggtc.ge, ggtc.ge"}
+{"ip":"94.43.92.94:443","organization":"NONE","commonName":"*.ggtc.ge","san":"*.ggtc.ge, ggtc.ge"}
+{"ip":"94.43.115.46:443","organization":"Fortinet Ltd.","commonName":"FortiGate","san":""}
+{"ip":"94.43.115.118:443","organization":"Fortinet","commonName":"FGT40FTK2309BN57","san":""}
+{"ip":"94.43.128.78:443","organization":"Fortinet Ltd.","commonName":"FortiGate","san":""}
+{"ip":"94.43.132.10:443","organization":"NONE","commonName":"*.ardi.ge","san":"*.ardi.ge, ardi.ge"}
+{"ip":"94.43.132.62:443","organization":"CloudFlare, Inc.","commonName":"CloudFlare Origin Certificate","san":"*.mytripmarket.com, mytripmarket.com"}
+{"ip":"94.43.132.250:443","organization":"Fortinet","commonName":"FGT80FTK20001520","san":""}
