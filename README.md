@@ -19,4 +19,4 @@ The data is intended for **research, reconnaissance, filtering, and enrichment u
 No warranty is provided. Ensure proper authorization before using this data.
 
 ## Contributions
-Updates and corrections are welcome via pull requests.
+Updates and corrections are welcome via pull requests :)
